@@ -11,7 +11,7 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 
 ### 3. Trails (3 days)
 + Users can view information about the trail (location, difficulty level, elevation, etc)
-+ Users will be able to view reviews and ratings from other users
++ Users will be able to see reviews and ratings from other users
 + Logged in users will be able to post reviews and rate the trail
 
 ### 4. Ratings & Reviews (2 days)
