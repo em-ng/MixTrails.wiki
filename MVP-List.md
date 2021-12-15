@@ -29,4 +29,4 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 ### 7. Production README (0.5 days)
 
 ## Bonus
-+ Allow users to search for nearby trails based on location
++ Allow users to search for nearby trails based on location on a map
