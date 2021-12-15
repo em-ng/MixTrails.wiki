@@ -19,7 +19,8 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 + Logged in users can save completed trails to their profile page
 
 ### 5. Parks (2 days)
-+ Users can view information about the park and list of recommended hikes
++ Users can view information about the park
++ Users will be able to view list of recommended hikes
 + Users will be able to navigate to other trail pages
 
 ### 6. Search (3 days)
