@@ -25,7 +25,8 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 + Logged in users can upload photos for individual trails
 
 ### 6. Search (3 days)
-+ Users can search for trails or parks by name
++ Users can search for parks or trails by name
++ Users can view suggestions for park or trails during input
 
 ### 7. Production README (0.5 days)
 
