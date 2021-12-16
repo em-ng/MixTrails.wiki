@@ -17,7 +17,7 @@
 | **column name** | **data type** | **details** |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `description` | text | not null |
 | `park_type` | string | not null |
 | `acreage` | integer | not null |
