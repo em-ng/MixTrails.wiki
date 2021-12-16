@@ -10,23 +10,25 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 + Users will be able to perform searches and view different trails
 
 ### 3. Trails (3 days)
++ Users can view map of trail
 + Users can view information about the trail (location, difficulty level, elevation, etc)
-+ Users will be able to see reviews and ratings from other users
++ Users will be able to read reviews from other users
 
-### 4. Ratings & Reviews (2 days)
-+ Logged in users can rate trails
-+ Logged in users can post reviews about their experience for that trail
-+ Logged in users can save completed trails to their profile page
-
-### 5. Parks (2 days)
+### 4. Parks (2 days)
 + Users can view information about the park
 + Users will be able to view list of recommended hikes
 + Users will be able to navigate to other trail pages
 
+### 5. Ratings/Reviews/Photos (2 days)
++ Logged in users can rate trails
++ Logged in users can create, edit, and delete reviews
++ Logged in users can upload photos for individual trails
+
 ### 6. Search (3 days)
-+ Allow users to be able to search by city, park, or trail name
++ Users can search for trails or parks by name
 
 ### 7. Production README (0.5 days)
 
 ## Bonus
 + Allow users to see nearby trails on a map
++ Allow logged in users to save completed trails to their profile page
