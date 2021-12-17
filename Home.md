@@ -6,4 +6,4 @@ Welcome to the MixTrails wiki!
 - [Database Schema](https://github.com/em-ng/MixTrails/wiki/Database-Schema)
 - [Sample State]()
 - [Frontend Routes and Components]()
-- [Backend Routes]()
+- [Backend Routes](https://github.com/em-ng/MixTrails/wiki/Backend-Routes)
