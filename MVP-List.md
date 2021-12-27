@@ -9,15 +9,16 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 + If a user logs in with invalid credentials, an error message will be displayed
 + Users will be able to perform searches and view different trails
 
-### 3. Trails (3 days)
-+ Users can view map of trail
+### 3. Parks and Trails (4 days)
++ Users can view information about the park
++ Users will be able to view list of recommended hikes
++ Users will be able to navigate to other trail pages from park page
 + Users can view information about the trail (location, difficulty level, elevation, etc)
 + Users will be able to read reviews from other users
 
-### 4. Parks (2 days)
-+ Users can view information about the park
-+ Users will be able to view list of recommended hikes
-+ Users will be able to navigate to other trail pages
+### 4. Maps (2 days)
++ Users will be able to view location of park
++ Users will be able to view location of trail
 
 ### 5. Ratings/Reviews/Photos (2 days)
 + Logged in users can rate trails
