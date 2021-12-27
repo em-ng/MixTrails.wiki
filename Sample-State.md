@@ -64,6 +64,4 @@
  },
  session: { currentUserId: 23 }
 }
-
-}
 ```
