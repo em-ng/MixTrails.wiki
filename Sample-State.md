@@ -56,7 +56,14 @@
            }
       },
  },
- ui:
+ ui: {
+      loading: true/false
+ },
+ errors: {
+          session: ["Invalid username or password"]
+ },
+ session: { currentUserId: 23 }
+}
 
 }
 ```
