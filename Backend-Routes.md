@@ -27,10 +27,3 @@
 
 ### `photos`
 * `POST /api/photos` - create a photo
-
-NOTES:
-Not sure if I need the following if a user can ideally see all the photos/reviews on a trails/:id page
-* `GET /api/trails/trail_id/reviews` - returns all reviews for a specific trail
-* `GET /api/trails/trail_id/photos` - returns all photos for a specific trail
-
-
