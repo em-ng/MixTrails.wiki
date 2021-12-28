@@ -46,15 +46,7 @@
                  userId: 17,
                  trailId: 10,
              }
-      },
-      photos: {
-           2: {
-                id: 2,
-                photoDate: "2020-07-16",
-                userId: 17,
-                trailId: 10
-           }
-      },
+      }
  },
  ui: {
       loading: true/false
