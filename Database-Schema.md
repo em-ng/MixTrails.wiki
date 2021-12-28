@@ -61,16 +61,3 @@
 + `user_id` references `users`
 + `trail_id` references `trails`
 
-## `photos`
-| **column name** | **data type** | **details** |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `photo_date` | date | not null |
-| `user_id` | integer | not null, indexed, foreign key |
-| `trail_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-+ `user_id` references `users`
-+ `trail_id` references `trails`
-
