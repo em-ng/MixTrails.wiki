@@ -23,7 +23,7 @@ MixTrails is a clone of AllTrails - a fitness and travel website used in outdoor
 ### 5. Ratings/Reviews/Photos (2 days)
 + Logged in users can rate trails
 + Logged in users can create, edit, and delete reviews
-+ Logged in users can upload photos for individual trails
++ Logged in users can upload photos (AWS) for individual trails
 
 ### 6. Search (3 days)
 + Users can search for parks or trails by name
