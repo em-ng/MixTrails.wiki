@@ -19,7 +19,7 @@ The following routes will be defined in the `App` Component and will render the 
   + `SignUpForm`
 
 ## Either:
-+ `/parks/:parkName
++ `/parks/:parkName`
   + `Park Component`
   + `TrailIndex`
     + `TrailIndexItem`
@@ -28,13 +28,13 @@ The following routes will be defined in the `App` Component and will render the 
     + `ReviewForm`
     + `ReviewIndex`
       + `ReviewIndexItem`
-+ `/users/:id`
++ `/members/:id`
   + `Profile Component`
-+ `/users/:id/reviews`
++ `/members/:id/reviews`
   + `ReviewIndex`
 
 ## If logged in:
-+ `/users/:id/edit`
++ `/my/profile/edit`
   + `ProfileForm`
 
 ## Modals:
