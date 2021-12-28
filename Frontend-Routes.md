@@ -23,7 +23,7 @@ The following routes will be defined in the `App` Component and will render the 
   + `Park Component`
   + `TrailIndex`
     + `TrailIndexItem`
-+ `/trails/:trailName
++ `/trails/:trailName`
   + `Trail Component`
     + `ReviewForm`
     + `ReviewIndex`
