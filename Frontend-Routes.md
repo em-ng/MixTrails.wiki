@@ -23,13 +23,19 @@ The following routes will be defined in the `App` Component and will render the 
   + `Park Component`
   + `TrailIndex`
     + `TrailIndexItem`
+      + `TrailName`
+      + `Description`
+      + `Photo`
 + `/trails/:trailName`
   + `Trail Component`
+    + `Description`
+    + `Photos`
     + `ReviewForm`
     + `ReviewIndex`
       + `ReviewIndexItem`
 + `/members/:id`
   + `Profile Component`
+    + `Name`
 + `/members/:id/reviews`
   + `ReviewIndex`
 
