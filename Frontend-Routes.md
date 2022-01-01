@@ -35,7 +35,9 @@ The following routes will be defined in the `App` Component and will render the 
       + `ReviewIndexItem`
 + `/members/:id`
   + `Profile Component`
-    + `Name`
+    + `Bio`
+    + `Reviews`
+    + `Photos`
 + `/members/:id/reviews`
   + `ReviewIndex`
 
