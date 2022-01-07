@@ -19,9 +19,12 @@
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 | `description` | text | not null |
+| `summary` | text | not null |
 | `park_type` | string | not null |
 | `acreage` | integer | not null |
 | `contact` | string | not null |
+| `lat` | float | not null |
+| `long` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -34,10 +37,13 @@
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
 | `description` | text | not null |
+| `summary` | text | not null |
 | `difficulty` | string | not null |
 | `length` | float | not null |
 | `elevation` | integer | not null |
 | `route_type` | string | not null |
+| `lat` | float | not null |
+| `long` | float | not null |
 | `park_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
