@@ -23,8 +23,8 @@
 | `park_type` | string | not null |
 | `acreage` | integer | not null |
 | `contact` | string | not null |
-| `lat` | float | not null |
-| `long` | float | not null |
+| `latitude` | float | not null |
+| `longitude` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -42,8 +42,8 @@
 | `length` | float | not null |
 | `elevation` | integer | not null |
 | `route_type` | string | not null |
-| `lat` | float | not null |
-| `long` | float | not null |
+| `latitude` | float | not null |
+| `longitude` | float | not null |
 | `park_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
